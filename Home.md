@@ -1,4 +1,3 @@
-![](http://s.developers.org.ua/img/announces/java_1.jpg)
 ***
 What is Java?                                       
 ***
