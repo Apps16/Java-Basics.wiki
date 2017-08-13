@@ -13,3 +13,4 @@ But if we consider C/C++,
 * compiler generate the .exe file that is OS dependent.
 * So when we run this .exe file on another OS it will not run because this file is OS dependent. 
 * So is not compatible with the another OS.
+* Thereby C and C++ are machine dependent languages.
