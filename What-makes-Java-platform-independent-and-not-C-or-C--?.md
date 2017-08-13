@@ -2,9 +2,11 @@ With Java,
 
 * When java compiler compiles any code, it generates the byte code, not the machine code.
 * Now this byte code need a interpreter to execute on a machine.
-* This interpreter is JVM.
+* This interpreter is JVM (Java Virtual Machine).
 * So JVM reads that byte code and executes it on the machine. 
 * Different JVM is designed for different OS and byte code is able to run on different OS.
+
+> Thus Java is designed such that it is executed on a JVM and not the machine itself, there by making it machine independent.
 
 But with C/C++
 
