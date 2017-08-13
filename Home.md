@@ -1,5 +1,5 @@
 ***
-# What is Java?
+What is Java?
 ***
 
 * Platform independent language
@@ -10,7 +10,7 @@
 Java is a compiled and interpreted language that is simple, strongly typed and case sensitive.
 
 ***
-# Features of Java 
+Features of Java 
 *** 
 
 + It has inbuilt garbage collection functionality
