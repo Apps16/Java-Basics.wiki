@@ -1,6 +1,8 @@
-# Why Java?
+# What is Java?
 
-* Platform independent language 
+* Platform independent language -
+  Java code and the compiled byte code was designed to be platform independent. Since they wanted Java to be coded such that it is not dependent on the physical machine, all platform independent code was put into the JVM. So since 
+
 * Imperative and object-oriented language
 * Simple
 * Robust and secure language
