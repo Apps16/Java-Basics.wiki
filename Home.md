@@ -7,7 +7,7 @@ What is Java?
 * Simple
 * Robust and secure language
 
-Java is a compiled and interpreted language that is simple, strongly typed and case sensitive.
+> Java is a compiled and interpreted language that is simple, strongly typed and case sensitive.
 
 ***
 Features of Java 
