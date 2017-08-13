@@ -1,4 +1,8 @@
-# Platform-independent language
+
+
+***
+What makes Java platform-independent?
+***
 
 * Java is complied into set of instructions that can be executed on any machine irrespective of the platform.
 * With Java, CPU executes the JVM which is platform dependent and JVM then executes the compiled byte code of Java.
