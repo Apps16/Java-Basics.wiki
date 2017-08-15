@@ -14,4 +14,11 @@ For different applications, String is used to store various details like usernam
 # Efficient caching of hashcode
 
 In Java, hashcode of strings are frequently used. 
-So if Strings are immutable, the hash code will remain same and it can be cached. Hence avoids the need in recalculation of hash code whenever it is used.
+So if Strings are immutable, the hash code will remain same and it can be cached. 
+
+> Hence avoids the need in recalculation of hash code whenever it is used.
+
+# Thread safe
+
+Since String values cannot be changed, it can be shared among multiple threads. 
+> Thus avoids the need of doing synchronization.
